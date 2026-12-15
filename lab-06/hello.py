@@ -1,1 +1,3 @@
-# Xoa dong nay, tu go ma theo hinh trong tai lieu Lab 6.
+tenNguoiDung = input("Nhap ten cua ban: ")
+print("Xin chao, " + tenNguoiDung)
+print("Lab 6 bat dau!")

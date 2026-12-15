@@ -1,1 +1,6 @@
-# Xoa dong nay, tu go ma theo hinh trong tai lieu Lab 6.
+import psutil
+
+phanTramCpu = psutil.cpu_percent(interval=1)
+phanTramRam = psutil.virtual_memory().percent
+print("CPU:", phanTramCpu, "%")
+print("RAM:", phanTramRam, "%")
